@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu du Morpion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu commun -->
+    <nav>
+        <ul id="menu">
+            <li>
+                <a href="page.web.html">Accueil</a>
+                <ul class="submenu">
+                    <li><a href="conversions.html">Conversions</a></li>
+                    <li><a href="travail.html">Présentation de notre travail</a></li>
+                    <li><a href="morpion.html">Jeu du Morpion</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Joue au Morpion contre l'ordinateur !</h1>
+        <div id="board"></div> <!-- Zone où la grille du morpion sera générée en JavaScript -->
+        <div id="message"></div> <!-- Zone où le gagnant sera annoncé -->
+        <button onclick="resetGame()">Recommencer le jeu</button>
+    </main>
+
+    <script src="script.js" defer></script>
+    </p><center>Vous pouvez essayer de jouer au jeu du morpion contre l'ordinateur. Il est  au niveau facile.</p> <!-- Centre le texte -->
+</body>
+</html>

@@ -1,0 +1,179 @@
+/* ===================================
+   Style général
+=================================== */
+body {
+    font-family: Bold, sans-serif;
+    margin: 0; /* Supprime la marge par défaut du navigateur */
+    padding: 0;
+    background-color: #D3D3D3; /* Fond par défaut pour les pages secondaires */
+}
+
+body.home {
+    background: white url('image_fond.jpg') no-repeat center; /* Fond blanc + image centrée sans répétition */
+    background-size: 100% 400%;/* etire l'image*/
+
+}
+
+main {
+    max-width: 800px;/* Largeur maximale du contenu */
+    margin: 50px auto;
+    text-align: center;/* Centre le texte */
+    padding: 20px;
+}
+
+/* Textes */
+h1 {
+    color: white;/* Couleur du titre */
+    margin-bottom: 20px;/* Espace sous le titre */
+}
+
+p {
+    color:#D3D3D3;/* Couleur du texte des paragraphes */
+    font-style: italic;
+    line-height: 3;/* Augmente l’espacement entre les lignes */
+}
+
+/* ===================================
+   Menu et sous-menu
+=================================== */
+#menu, #menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;/* Supprime les marges internes et externes */
+}
+
+#menu {
+    display: flex; /* Met les éléments du menu sur une ligne */
+    justify-content: center; /* Centre le menu horizontalement */
+    background-color: #333;    /* Couleur de fond du menu */
+
+}
+
+#menu > li {
+    position: relative;/* Sert de référence pour positionner le sous-menu */
+}
+
+#menu a {
+    display: block;/* pour pouvoir cliquer sur le lien */
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;/* Supprime le soulignement */
+    font-weight: bold;/* Texte en gras */
+    transition: background 0.3s;
+}
+
+#menu a:hover {
+    background-color: #555;/* Change la couleur de fond quand on clique dessus */
+}
+
+/* Conversion */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;/* Placé juste en dessous du menu principal */
+    left: 0;
+    background-color: #333;
+    min-width: 200px;
+    z-index: 10;/* Passe au-dessus des autres éléments */
+}
+
+.submenu li a {
+    padding: 10px 15px;
+}
+
+#menu li:hover > .submenu {
+    display: block;/* Affiche le sous-menu quand on survole le menu */
+}
+
+/* ===================================
+   Formulaire
+=================================== */
+label {
+    display: block;/* Chaque label prend une ligne entière */
+    margin: 10px 0 5px;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 200px;
+    text-align: center;
+    margin-bottom: 10px;
+	/* Style des champs de saisie */
+}
+
+input[type="button"] {
+    padding: 10px 20px;
+    margin: 10px 5px;
+    cursor: pointer;
+    border: none;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+	/* Style des boutons */
+}
+
+
+input[type="button"]:hover {
+    background-color: #555;
+	/* Change la couleur du bouton au survol */
+}
+
+
+
+.section-image {
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto;
+	/* Centre la section image */
+}
+
+.section-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+	/*arrondit les coins */
+}
+
+
+
+
+/* ===================================
+   Morpion
+=================================== */
+#board {
+    display: grid; /* Utilise une grille CSS */
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);/* Crée une grille 3x3 */
+    gap: 5px;
+    justify-content: center;
+    margin: 0 auto 20px;
+	  /* Centre la grille */
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    font-size: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: 2px solid #333;
+    background-color: #fff;
+    transition: background-color 0.3s;
+	 /* Style des cases */
+}
+
+.cell:hover {
+    background-color: #e0e0e0;
+	/* Effet au survol */
+}
+
+#message {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+	/* Style du message du jeu */
+}
+

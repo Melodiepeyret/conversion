@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu commun -->
+    <nav>
+        <ul id="menu">
+            <li>
+                <a href="page.web.html">Accueil</a>
+                <ul class="submenu">
+                    <li><a href="conversions.html">Conversions</a></li> <!-- Lien vers conversions -->
+                    <li><a href="travail.html">Présentation de notre travail</a></li> <!-- Lien vers presentation -->
+                    <li><a href="morpion.html">Jeu du Morpion</a></li> <!-- Lien vers le jeu du morpion -->
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Conversions</h1>
+
+        <div>
+            <label for="decimal">Décimal :</label><!--etiquette-->
+            <input type="text" id="decimal"><!--rentrer du text-->
+        </div>
+
+        <div>
+            <label for="binaire">Binaire :</label>
+            <input type="text" id="binaire">
+        </div>
+
+        <div>
+            <label for="hexadecimal">Hexadécimal :</label>
+            <input type="text" id="hexadecimal">
+        </div>
+
+        <div>
+            <input type="button" value="Convertir" onclick="conversion()"><!-- boutton de conversion -->
+            <input type="button" value="Effacer" onclick="effacer()"><!-- boutton pur effacer -->
+        </div>
+    </main>
+  </p><center>Voici la partie d'aide aux conversions d'octets, remplissez en binaire, décimal ou hexadécimal afin d'avoir la conversion dans les 2 autres données </p>
+    <script src="script.js" defer></script>
+</body>
+</html>
+
+
